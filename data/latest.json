@@ -1,30 +1,30 @@
 {
-  "coletado_em": "2026-11-28",
+  "coletado_em": "2026-11-29",
   "periodo": {
-    "inicio": "2026-10-29",
-    "fim": "2026-11-25",
+    "inicio": "2026-10-30",
+    "fim": "2026-11-26",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-10-31",
-    "fim": "2026-11-27",
+    "inicio": "2026-11-01",
+    "fim": "2026-11-28",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
-      "cliques": 27,
-      "impressoes": 468,
-      "ctr": 5.77,
-      "posicao_media": 10.8
+      "cliques": 33,
+      "impressoes": 482,
+      "ctr": 6.85,
+      "posicao_media": 10.5
     },
     "consultas": [
       {
         "termo": "service farma",
-        "cliques": 13,
-        "impressoes": 19,
-        "ctr": 68.42,
-        "posicao": 1.9
+        "cliques": 15,
+        "impressoes": 23,
+        "ctr": 65.22,
+        "posicao": 1.8
       },
       {
         "termo": "farma service",
@@ -162,7 +162,7 @@
       {
         "termo": "farmaservice",
         "cliques": 0,
-        "impressoes": 5,
+        "impressoes": 4,
         "ctr": 0,
         "posicao": 5
       },
@@ -198,43 +198,43 @@
     "paginas": [
       {
         "url": "https://servicefarma.far.br/",
-        "cliques": 20,
-        "impressoes": 363,
-        "posicao": 11.7
+        "cliques": 26,
+        "impressoes": 379,
+        "posicao": 11.3
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
         "cliques": 3,
-        "impressoes": 74,
-        "posicao": 5.5
+        "impressoes": 81,
+        "posicao": 5.3
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
         "cliques": 3,
-        "impressoes": 55,
-        "posicao": 5.2
+        "impressoes": 57,
+        "posicao": 5.1
       },
       {
         "url": "http://servicefarma.far.br/",
         "cliques": 1,
-        "impressoes": 46,
-        "posicao": 8.2
+        "impressoes": 51,
+        "posicao": 8.1
       },
       {
         "url": "https://servicefarma.far.br/politica-de-privacidade/",
         "cliques": 0,
-        "impressoes": 22,
-        "posicao": 2.1
+        "impressoes": 27,
+        "posicao": 1.9
       }
     ],
     "dispositivos": [
       {
         "dispositivo": "DESKTOP",
-        "cliques": 20
+        "cliques": 23
       },
       {
         "dispositivo": "MOBILE",
-        "cliques": 7
+        "cliques": 10
       },
       {
         "dispositivo": "TABLET",
@@ -245,20 +245,20 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 73,
-      "usuarios": 55,
-      "taxa_engajamento": 52.1,
+      "sessoes": 75,
+      "usuarios": 57,
+      "taxa_engajamento": 53.3,
       "conversoes": 0
     },
     "origem": [
       {
         "canal": "Organic Search",
-        "sessoes": 43,
+        "sessoes": 44,
         "conversoes": 0
       },
       {
         "canal": "Direct",
-        "sessoes": 25,
+        "sessoes": 26,
         "conversoes": 0
       },
       {
@@ -281,19 +281,19 @@
       {
         "fonte": "google",
         "midia": "organic",
-        "sessoes": 35,
+        "sessoes": 37,
         "conversoes": 0
       },
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 25,
+        "sessoes": 26,
         "conversoes": 0
       },
       {
         "fonte": "bing",
         "midia": "organic",
-        "sessoes": 8,
+        "sessoes": 7,
         "conversoes": 0
       },
       {
