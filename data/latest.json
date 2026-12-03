@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-02",
+  "coletado_em": "2026-12-03",
   "periodo": {
-    "inicio": "2026-11-02",
-    "fim": "2026-11-29",
+    "inicio": "2026-11-03",
+    "fim": "2026-11-30",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-11-04",
-    "fim": "2026-12-01",
+    "inicio": "2026-11-05",
+    "fim": "2026-12-02",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
       "cliques": 32,
-      "impressoes": 533,
-      "ctr": 6.0,
-      "posicao_media": 11.5
+      "impressoes": 560,
+      "ctr": 5.71,
+      "posicao_media": 11.4
     },
     "consultas": [
       {
@@ -31,7 +31,7 @@
         "cliques": 2,
         "impressoes": 27,
         "ctr": 7.41,
-        "posicao": 9.8
+        "posicao": 9.9
       },
       {
         "termo": "+ farma",
@@ -57,9 +57,9 @@
       {
         "termo": "assessoria para indústria farmacêutica",
         "cliques": 0,
-        "impressoes": 4,
+        "impressoes": 7,
         "ctr": 0,
-        "posicao": 90.5
+        "posicao": 60.9
       },
       {
         "termo": "calcular preço de serviços farmacêuticos",
@@ -127,7 +127,7 @@
       {
         "termo": "farma",
         "cliques": 0,
-        "impressoes": 149,
+        "impressoes": 155,
         "ctr": 0,
         "posicao": 12.9
       },
@@ -199,8 +199,8 @@
       {
         "url": "https://servicefarma.far.br/",
         "cliques": 24,
-        "impressoes": 434,
-        "posicao": 12.2
+        "impressoes": 459,
+        "posicao": 12.1
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
@@ -211,8 +211,8 @@
       {
         "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
         "cliques": 3,
-        "impressoes": 73,
-        "posicao": 6.0
+        "impressoes": 76,
+        "posicao": 6.1
       },
       {
         "url": "http://servicefarma.far.br/",
@@ -246,24 +246,24 @@
     "configurado": true,
     "resumo": {
       "sessoes": 72,
-      "usuarios": 55,
-      "taxa_engajamento": 54.2,
-      "conversoes": 0
+      "usuarios": 56,
+      "taxa_engajamento": 59.7,
+      "conversoes": 1
     },
     "origem": [
       {
         "canal": "Organic Search",
-        "sessoes": 43,
-        "conversoes": 0
+        "sessoes": 44,
+        "conversoes": 1
       },
       {
         "canal": "Direct",
-        "sessoes": 23,
+        "sessoes": 21,
         "conversoes": 0
       },
       {
         "canal": "Referral",
-        "sessoes": 3,
+        "sessoes": 4,
         "conversoes": 0
       },
       {
@@ -286,24 +286,30 @@
       {
         "fonte": "google",
         "midia": "organic",
-        "sessoes": 37,
-        "conversoes": 0
+        "sessoes": 39,
+        "conversoes": 1
       },
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 23,
+        "sessoes": 21,
         "conversoes": 0
       },
       {
         "fonte": "bing",
         "midia": "organic",
-        "sessoes": 6,
+        "sessoes": 5,
         "conversoes": 0
       },
       {
         "fonte": "chatgpt.com",
         "midia": "ai-assistant",
+        "sessoes": 2,
+        "conversoes": 0
+      },
+      {
+        "fonte": "linktr.ee",
+        "midia": "referral",
         "sessoes": 2,
         "conversoes": 0
       },
@@ -321,12 +327,6 @@
       },
       {
         "fonte": "linkedin.com",
-        "midia": "referral",
-        "sessoes": 1,
-        "conversoes": 0
-      },
-      {
-        "fonte": "linktr.ee",
         "midia": "referral",
         "sessoes": 1,
         "conversoes": 0
