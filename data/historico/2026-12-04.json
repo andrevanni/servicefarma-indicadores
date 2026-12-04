@@ -1,0 +1,332 @@
+{
+  "coletado_em": "2026-12-04",
+  "periodo": {
+    "inicio": "2026-11-04",
+    "fim": "2026-12-01",
+    "dias": 28
+  },
+  "periodo_ga4": {
+    "inicio": "2026-11-06",
+    "fim": "2026-12-03",
+    "dias": 28
+  },
+  "site": "sc-domain:servicefarma.far.br",
+  "search_console": {
+    "resumo": {
+      "cliques": 32,
+      "impressoes": 614,
+      "ctr": 5.21,
+      "posicao_media": 11.7
+    },
+    "consultas": [
+      {
+        "termo": "service farma",
+        "cliques": 14,
+        "impressoes": 21,
+        "ctr": 66.67,
+        "posicao": 1.6
+      },
+      {
+        "termo": "farma service",
+        "cliques": 2,
+        "impressoes": 28,
+        "ctr": 7.14,
+        "posicao": 9.9
+      },
+      {
+        "termo": "+ farma",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 12
+      },
+      {
+        "termo": "anb farma",
+        "cliques": 0,
+        "impressoes": 3,
+        "ctr": 0,
+        "posicao": 46.3
+      },
+      {
+        "termo": "anbfarma",
+        "cliques": 0,
+        "impressoes": 3,
+        "ctr": 0,
+        "posicao": 65
+      },
+      {
+        "termo": "assessoria para indústria farmacêutica",
+        "cliques": 0,
+        "impressoes": 7,
+        "ctr": 0,
+        "posicao": 60.9
+      },
+      {
+        "termo": "calcular preço de serviços farmacêuticos",
+        "cliques": 0,
+        "impressoes": 2,
+        "ctr": 0,
+        "posicao": 44
+      },
+      {
+        "termo": "consultor farma",
+        "cliques": 0,
+        "impressoes": 2,
+        "ctr": 0,
+        "posicao": 60.5
+      },
+      {
+        "termo": "consultoria farmaceutica",
+        "cliques": 0,
+        "impressoes": 2,
+        "ctr": 0,
+        "posicao": 5
+      },
+      {
+        "termo": "consultoria para indústria farmacêutica",
+        "cliques": 0,
+        "impressoes": 3,
+        "ctr": 0,
+        "posicao": 30.3
+      },
+      {
+        "termo": "consultorio farmaceutico",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 1
+      },
+      {
+        "termo": "consultoría farma",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 65
+      },
+      {
+        "termo": "empresa far",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 8
+      },
+      {
+        "termo": "execução comercial farma",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 39
+      },
+      {
+        "termo": "far ma",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 9
+      },
+      {
+        "termo": "farma",
+        "cliques": 0,
+        "impressoes": 185,
+        "ctr": 0,
+        "posicao": 12.7
+      },
+      {
+        "termo": "farma +",
+        "cliques": 0,
+        "impressoes": 3,
+        "ctr": 0,
+        "posicao": 13
+      },
+      {
+        "termo": "farma consultoria",
+        "cliques": 0,
+        "impressoes": 10,
+        "ctr": 0,
+        "posicao": 24.6
+      },
+      {
+        "termo": "farma serve",
+        "cliques": 0,
+        "impressoes": 2,
+        "ctr": 0,
+        "posicao": 3
+      },
+      {
+        "termo": "farma web",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 41
+      },
+      {
+        "termo": "farmaservice",
+        "cliques": 0,
+        "impressoes": 4,
+        "ctr": 0,
+        "posicao": 5
+      },
+      {
+        "termo": "farmq",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 13
+      },
+      {
+        "termo": "farna",
+        "cliques": 0,
+        "impressoes": 3,
+        "ctr": 0,
+        "posicao": 12.3
+      },
+      {
+        "termo": "hos]",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 1
+      },
+      {
+        "termo": "nomes",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 4
+      }
+    ],
+    "paginas": [
+      {
+        "url": "https://servicefarma.far.br/",
+        "cliques": 24,
+        "impressoes": 507,
+        "posicao": 12.1
+      },
+      {
+        "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
+        "cliques": 4,
+        "impressoes": 62,
+        "posicao": 7.5
+      },
+      {
+        "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
+        "cliques": 3,
+        "impressoes": 77,
+        "posicao": 6.2
+      },
+      {
+        "url": "http://servicefarma.far.br/",
+        "cliques": 1,
+        "impressoes": 52,
+        "posicao": 8.1
+      },
+      {
+        "url": "https://servicefarma.far.br/politica-de-privacidade/",
+        "cliques": 0,
+        "impressoes": 26,
+        "posicao": 2.0
+      }
+    ],
+    "dispositivos": [
+      {
+        "dispositivo": "DESKTOP",
+        "cliques": 23
+      },
+      {
+        "dispositivo": "MOBILE",
+        "cliques": 9
+      },
+      {
+        "dispositivo": "TABLET",
+        "cliques": 0
+      }
+    ]
+  },
+  "ga4": {
+    "configurado": true,
+    "resumo": {
+      "sessoes": 68,
+      "usuarios": 56,
+      "taxa_engajamento": 60.3,
+      "conversoes": 1
+    },
+    "origem": [
+      {
+        "canal": "Organic Search",
+        "sessoes": 41,
+        "conversoes": 1
+      },
+      {
+        "canal": "Direct",
+        "sessoes": 19,
+        "conversoes": 0
+      },
+      {
+        "canal": "Referral",
+        "sessoes": 4,
+        "conversoes": 0
+      },
+      {
+        "canal": "AI Assistant",
+        "sessoes": 3,
+        "conversoes": 0
+      },
+      {
+        "canal": "Organic Social",
+        "sessoes": 1,
+        "conversoes": 0
+      }
+    ],
+    "fontes": [
+      {
+        "fonte": "google",
+        "midia": "organic",
+        "sessoes": 37,
+        "conversoes": 1
+      },
+      {
+        "fonte": "(direct)",
+        "midia": "(none)",
+        "sessoes": 19,
+        "conversoes": 0
+      },
+      {
+        "fonte": "bing",
+        "midia": "organic",
+        "sessoes": 4,
+        "conversoes": 0
+      },
+      {
+        "fonte": "chatgpt.com",
+        "midia": "ai-assistant",
+        "sessoes": 3,
+        "conversoes": 0
+      },
+      {
+        "fonte": "linktr.ee",
+        "midia": "referral",
+        "sessoes": 2,
+        "conversoes": 0
+      },
+      {
+        "fonte": "sfsimuladormarkup.netlify.app",
+        "midia": "referral",
+        "sessoes": 2,
+        "conversoes": 0
+      },
+      {
+        "fonte": "linkedin.com",
+        "midia": "referral",
+        "sessoes": 1,
+        "conversoes": 0
+      }
+    ],
+    "campanhas": [
+      {
+        "campanha": "(ai-assistant)",
+        "sessoes": 3,
+        "conversoes": 0
+      }
+    ]
+  }
+}
