@@ -1,37 +1,37 @@
 {
-  "coletado_em": "2026-12-06",
+  "coletado_em": "2026-12-07",
   "periodo": {
-    "inicio": "2026-11-06",
-    "fim": "2026-12-03",
+    "inicio": "2026-11-07",
+    "fim": "2026-12-04",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-11-08",
-    "fim": "2026-12-05",
+    "inicio": "2026-11-09",
+    "fim": "2026-12-06",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
-      "cliques": 32,
-      "impressoes": 674,
-      "ctr": 4.75,
-      "posicao_media": 11.5
+      "cliques": 34,
+      "impressoes": 703,
+      "ctr": 4.84,
+      "posicao_media": 11.4
     },
     "consultas": [
       {
         "termo": "service farma",
-        "cliques": 14,
-        "impressoes": 23,
-        "ctr": 60.87,
-        "posicao": 1.5
+        "cliques": 16,
+        "impressoes": 24,
+        "ctr": 66.67,
+        "posicao": 1
       },
       {
         "termo": "farma service",
         "cliques": 2,
-        "impressoes": 27,
-        "ctr": 7.41,
-        "posicao": 7.1
+        "impressoes": 25,
+        "ctr": 8.0,
+        "posicao": 7.3
       },
       {
         "termo": "+ farma",
@@ -43,9 +43,9 @@
       {
         "termo": "anb farma",
         "cliques": 0,
-        "impressoes": 3,
+        "impressoes": 2,
         "ctr": 0,
-        "posicao": 46.3
+        "posicao": 69
       },
       {
         "termo": "anbfarma",
@@ -120,9 +120,9 @@
       {
         "termo": "farma",
         "cliques": 0,
-        "impressoes": 218,
+        "impressoes": 235,
         "ctr": 0,
-        "posicao": 12.5
+        "posicao": 12.3
       },
       {
         "termo": "farma +",
@@ -162,9 +162,9 @@
       {
         "termo": "farmq",
         "cliques": 0,
-        "impressoes": 2,
+        "impressoes": 3,
         "ctr": 0,
-        "posicao": 12
+        "posicao": 11.3
       },
       {
         "termo": "farna",
@@ -198,43 +198,43 @@
     "paginas": [
       {
         "url": "https://servicefarma.far.br/",
-        "cliques": 24,
-        "impressoes": 558,
-        "posicao": 11.7
+        "cliques": 27,
+        "impressoes": 588,
+        "posicao": 11.6
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
         "cliques": 4,
-        "impressoes": 78,
-        "posicao": 8.6
+        "impressoes": 80,
+        "posicao": 8.4
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
-        "cliques": 3,
-        "impressoes": 77,
-        "posicao": 5.9
+        "cliques": 2,
+        "impressoes": 79,
+        "posicao": 5.8
       },
       {
         "url": "http://servicefarma.far.br/",
         "cliques": 1,
-        "impressoes": 50,
-        "posicao": 7.7
+        "impressoes": 54,
+        "posicao": 7.6
       },
       {
         "url": "https://servicefarma.far.br/politica-de-privacidade/",
         "cliques": 0,
-        "impressoes": 27,
-        "posicao": 1.7
+        "impressoes": 29,
+        "posicao": 1.6
       }
     ],
     "dispositivos": [
       {
         "dispositivo": "DESKTOP",
-        "cliques": 23
+        "cliques": 26
       },
       {
         "dispositivo": "MOBILE",
-        "cliques": 9
+        "cliques": 8
       },
       {
         "dispositivo": "TABLET",
@@ -245,20 +245,20 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 75,
+      "sessoes": 74,
       "usuarios": 62,
-      "taxa_engajamento": 60.0,
+      "taxa_engajamento": 59.5,
       "conversoes": 1
     },
     "origem": [
       {
         "canal": "Organic Search",
-        "sessoes": 44,
+        "sessoes": 42,
         "conversoes": 1
       },
       {
         "canal": "Direct",
-        "sessoes": 23,
+        "sessoes": 24,
         "conversoes": 0
       },
       {
@@ -287,13 +287,7 @@
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 23,
-        "conversoes": 0
-      },
-      {
-        "fonte": "bing",
-        "midia": "organic",
-        "sessoes": 3,
+        "sessoes": 24,
         "conversoes": 0
       },
       {
@@ -312,6 +306,12 @@
         "fonte": "sfsimuladormarkup.netlify.app",
         "midia": "referral",
         "sessoes": 2,
+        "conversoes": 0
+      },
+      {
+        "fonte": "bing",
+        "midia": "organic",
+        "sessoes": 1,
         "conversoes": 0
       },
       {
