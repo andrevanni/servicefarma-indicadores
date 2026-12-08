@@ -1,36 +1,36 @@
 {
-  "coletado_em": "2026-12-07",
+  "coletado_em": "2026-12-08",
   "periodo": {
-    "inicio": "2026-11-07",
-    "fim": "2026-12-04",
+    "inicio": "2026-11-08",
+    "fim": "2026-12-05",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-11-09",
-    "fim": "2026-12-06",
+    "inicio": "2026-11-10",
+    "fim": "2026-12-07",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
-      "cliques": 34,
-      "impressoes": 703,
-      "ctr": 4.84,
-      "posicao_media": 11.4
+      "cliques": 33,
+      "impressoes": 722,
+      "ctr": 4.57,
+      "posicao_media": 11.6
     },
     "consultas": [
       {
         "termo": "service farma",
         "cliques": 16,
-        "impressoes": 24,
-        "ctr": 66.67,
-        "posicao": 1
+        "impressoes": 26,
+        "ctr": 61.54,
+        "posicao": 1.7
       },
       {
         "termo": "farma service",
         "cliques": 2,
-        "impressoes": 25,
-        "ctr": 8.0,
+        "impressoes": 24,
+        "ctr": 8.33,
         "posicao": 7.3
       },
       {
@@ -78,9 +78,9 @@
       {
         "termo": "consultoria farmaceutica",
         "cliques": 0,
-        "impressoes": 2,
+        "impressoes": 3,
         "ctr": 0,
-        "posicao": 5
+        "posicao": 19.3
       },
       {
         "termo": "consultoria para indústria farmacêutica",
@@ -90,11 +90,11 @@
         "posicao": 30.3
       },
       {
-        "termo": "consultoría farma",
+        "termo": "drogaria servfarma",
         "cliques": 0,
         "impressoes": 1,
         "ctr": 0,
-        "posicao": 65
+        "posicao": 38
       },
       {
         "termo": "empresa far",
@@ -111,16 +111,9 @@
         "posicao": 39
       },
       {
-        "termo": "far ma",
-        "cliques": 0,
-        "impressoes": 1,
-        "ctr": 0,
-        "posicao": 9
-      },
-      {
         "termo": "farma",
         "cliques": 0,
-        "impressoes": 235,
+        "impressoes": 250,
         "ctr": 0,
         "posicao": 12.3
       },
@@ -137,6 +130,13 @@
         "impressoes": 10,
         "ctr": 0,
         "posicao": 24.6
+      },
+      {
+        "termo": "farma empresa",
+        "cliques": 0,
+        "impressoes": 2,
+        "ctr": 0,
+        "posicao": 43
       },
       {
         "termo": "farma serve",
@@ -190,21 +190,21 @@
       {
         "termo": "pharma gestão",
         "cliques": 0,
-        "impressoes": 1,
+        "impressoes": 2,
         "ctr": 0,
-        "posicao": 65
+        "posicao": 56.5
       }
     ],
     "paginas": [
       {
         "url": "https://servicefarma.far.br/",
         "cliques": 27,
-        "impressoes": 588,
-        "posicao": 11.6
+        "impressoes": 605,
+        "posicao": 11.8
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
-        "cliques": 4,
+        "cliques": 3,
         "impressoes": 80,
         "posicao": 8.4
       },
@@ -217,14 +217,14 @@
       {
         "url": "http://servicefarma.far.br/",
         "cliques": 1,
-        "impressoes": 54,
-        "posicao": 7.6
+        "impressoes": 56,
+        "posicao": 7.5
       },
       {
         "url": "https://servicefarma.far.br/politica-de-privacidade/",
         "cliques": 0,
-        "impressoes": 29,
-        "posicao": 1.6
+        "impressoes": 30,
+        "posicao": 2.2
       }
     ],
     "dispositivos": [
@@ -234,7 +234,7 @@
       },
       {
         "dispositivo": "MOBILE",
-        "cliques": 8
+        "cliques": 7
       },
       {
         "dispositivo": "TABLET",
@@ -245,9 +245,9 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 74,
-      "usuarios": 62,
-      "taxa_engajamento": 59.5,
+      "sessoes": 78,
+      "usuarios": 66,
+      "taxa_engajamento": 57.7,
       "conversoes": 1
     },
     "origem": [
@@ -258,17 +258,17 @@
       },
       {
         "canal": "Direct",
-        "sessoes": 24,
+        "sessoes": 27,
+        "conversoes": 0
+      },
+      {
+        "canal": "AI Assistant",
+        "sessoes": 4,
         "conversoes": 0
       },
       {
         "canal": "Referral",
         "sessoes": 4,
-        "conversoes": 0
-      },
-      {
-        "canal": "AI Assistant",
-        "sessoes": 3,
         "conversoes": 0
       },
       {
@@ -287,13 +287,13 @@
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 24,
+        "sessoes": 27,
         "conversoes": 0
       },
       {
         "fonte": "chatgpt.com",
         "midia": "ai-assistant",
-        "sessoes": 3,
+        "sessoes": 4,
         "conversoes": 0
       },
       {
@@ -324,7 +324,7 @@
     "campanhas": [
       {
         "campanha": "(ai-assistant)",
-        "sessoes": 3,
+        "sessoes": 4,
         "conversoes": 0
       }
     ]
