@@ -1,37 +1,37 @@
 {
-  "coletado_em": "2026-12-12",
+  "coletado_em": "2026-12-13",
   "periodo": {
-    "inicio": "2026-11-12",
-    "fim": "2026-12-09",
+    "inicio": "2026-11-13",
+    "fim": "2026-12-10",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-11-14",
-    "fim": "2026-12-11",
+    "inicio": "2026-11-15",
+    "fim": "2026-12-12",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
-      "cliques": 35,
-      "impressoes": 771,
-      "ctr": 4.54,
+      "cliques": 37,
+      "impressoes": 833,
+      "ctr": 4.44,
       "posicao_media": 11.5
     },
     "consultas": [
       {
         "termo": "service farma",
-        "cliques": 18,
-        "impressoes": 27,
-        "ctr": 66.67,
+        "cliques": 20,
+        "impressoes": 29,
+        "ctr": 68.97,
         "posicao": 1.7
       },
       {
         "termo": "farma service",
         "cliques": 2,
-        "impressoes": 22,
-        "ctr": 9.09,
-        "posicao": 7.3
+        "impressoes": 21,
+        "ctr": 9.52,
+        "posicao": 7.2
       },
       {
         "termo": "+ farma",
@@ -120,9 +120,9 @@
       {
         "termo": "farma",
         "cliques": 0,
-        "impressoes": 293,
+        "impressoes": 325,
         "ctr": 0,
-        "posicao": 12.2
+        "posicao": 12.1
       },
       {
         "termo": "farma +",
@@ -148,9 +148,9 @@
       {
         "termo": "farma serve",
         "cliques": 0,
-        "impressoes": 3,
+        "impressoes": 4,
         "ctr": 0,
-        "posicao": 3
+        "posicao": 4.5
       },
       {
         "termo": "farma todos",
@@ -176,9 +176,9 @@
       {
         "termo": "farna",
         "cliques": 0,
-        "impressoes": 5,
+        "impressoes": 6,
         "ctr": 0,
-        "posicao": 11.4
+        "posicao": 11.3
       },
       {
         "termo": "nomes",
@@ -198,43 +198,43 @@
     "paginas": [
       {
         "url": "https://servicefarma.far.br/",
-        "cliques": 29,
-        "impressoes": 650,
-        "posicao": 11.8
+        "cliques": 31,
+        "impressoes": 711,
+        "posicao": 11.7
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
         "cliques": 3,
-        "impressoes": 85,
-        "posicao": 8.1
+        "impressoes": 92,
+        "posicao": 8.0
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
         "cliques": 2,
         "impressoes": 80,
-        "posicao": 6.1
+        "posicao": 5.8
       },
       {
         "url": "http://servicefarma.far.br/",
         "cliques": 1,
-        "impressoes": 56,
-        "posicao": 6.2
+        "impressoes": 58,
+        "posicao": 7.4
       },
       {
         "url": "https://servicefarma.far.br/politica-de-privacidade/",
         "cliques": 0,
-        "impressoes": 32,
+        "impressoes": 33,
         "posicao": 2.1
       }
     ],
     "dispositivos": [
       {
         "dispositivo": "DESKTOP",
-        "cliques": 28
+        "cliques": 29
       },
       {
         "dispositivo": "MOBILE",
-        "cliques": 7
+        "cliques": 8
       },
       {
         "dispositivo": "TABLET",
@@ -245,21 +245,21 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 92,
-      "usuarios": 80,
-      "taxa_engajamento": 47.8,
+      "sessoes": 95,
+      "usuarios": 84,
+      "taxa_engajamento": 44.2,
       "conversoes": 1
     },
     "origem": [
       {
-        "canal": "Organic Search",
-        "sessoes": 45,
-        "conversoes": 1
+        "canal": "Direct",
+        "sessoes": 44,
+        "conversoes": 0
       },
       {
-        "canal": "Direct",
-        "sessoes": 39,
-        "conversoes": 0
+        "canal": "Organic Search",
+        "sessoes": 44,
+        "conversoes": 1
       },
       {
         "canal": "AI Assistant",
@@ -268,22 +268,22 @@
       },
       {
         "canal": "Referral",
-        "sessoes": 4,
+        "sessoes": 3,
         "conversoes": 0
       }
     ],
     "fontes": [
       {
-        "fonte": "google",
-        "midia": "organic",
-        "sessoes": 44,
-        "conversoes": 1
-      },
-      {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 39,
+        "sessoes": 44,
         "conversoes": 0
+      },
+      {
+        "fonte": "google",
+        "midia": "organic",
+        "sessoes": 43,
+        "conversoes": 1
       },
       {
         "fonte": "chatgpt.com",
@@ -298,14 +298,14 @@
         "conversoes": 0
       },
       {
-        "fonte": "sfsimuladormarkup.netlify.app",
-        "midia": "referral",
-        "sessoes": 2,
+        "fonte": "bing",
+        "midia": "organic",
+        "sessoes": 1,
         "conversoes": 0
       },
       {
-        "fonte": "bing",
-        "midia": "organic",
+        "fonte": "sfsimuladormarkup.netlify.app",
+        "midia": "referral",
         "sessoes": 1,
         "conversoes": 0
       }
