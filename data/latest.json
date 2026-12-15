@@ -1,37 +1,37 @@
 {
-  "coletado_em": "2026-12-13",
+  "coletado_em": "2026-12-15",
   "periodo": {
-    "inicio": "2026-11-13",
-    "fim": "2026-12-10",
+    "inicio": "2026-11-15",
+    "fim": "2026-12-12",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-11-15",
-    "fim": "2026-12-12",
+    "inicio": "2026-11-17",
+    "fim": "2026-12-14",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
-      "cliques": 37,
-      "impressoes": 833,
-      "ctr": 4.44,
-      "posicao_media": 11.5
+      "cliques": 34,
+      "impressoes": 828,
+      "ctr": 4.11,
+      "posicao_media": 11.4
     },
     "consultas": [
       {
         "termo": "service farma",
-        "cliques": 20,
-        "impressoes": 29,
-        "ctr": 68.97,
+        "cliques": 19,
+        "impressoes": 28,
+        "ctr": 67.86,
         "posicao": 1.7
       },
       {
         "termo": "farma service",
-        "cliques": 2,
+        "cliques": 1,
         "impressoes": 21,
-        "ctr": 9.52,
-        "posicao": 7.2
+        "ctr": 4.76,
+        "posicao": 7.3
       },
       {
         "termo": "+ farma",
@@ -57,9 +57,9 @@
       {
         "termo": "assessoria para indústria farmacêutica",
         "cliques": 0,
-        "impressoes": 7,
+        "impressoes": 8,
         "ctr": 0,
-        "posicao": 52
+        "posicao": 51.6
       },
       {
         "termo": "calcular preço de serviços farmacêuticos",
@@ -92,9 +92,9 @@
       {
         "termo": "consultoria para indústria farmacêutica",
         "cliques": 0,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0,
-        "posicao": 40
+        "posicao": 12
       },
       {
         "termo": "drogaria servfarma",
@@ -120,7 +120,7 @@
       {
         "termo": "farma",
         "cliques": 0,
-        "impressoes": 325,
+        "impressoes": 315,
         "ctr": 0,
         "posicao": 12.1
       },
@@ -160,6 +160,13 @@
         "posicao": 89
       },
       {
+        "termo": "farmafar",
+        "cliques": 0,
+        "impressoes": 1,
+        "ctr": 0,
+        "posicao": 11
+      },
+      {
         "termo": "farmaservice",
         "cliques": 0,
         "impressoes": 5,
@@ -176,9 +183,9 @@
       {
         "termo": "farna",
         "cliques": 0,
-        "impressoes": 6,
+        "impressoes": 4,
         "ctr": 0,
-        "posicao": 11.3
+        "posicao": 11
       },
       {
         "termo": "nomes",
@@ -186,51 +193,44 @@
         "impressoes": 1,
         "ctr": 0,
         "posicao": 4
-      },
-      {
-        "termo": "pharma gestao",
-        "cliques": 0,
-        "impressoes": 1,
-        "ctr": 0,
-        "posicao": 5
       }
     ],
     "paginas": [
       {
         "url": "https://servicefarma.far.br/",
-        "cliques": 31,
-        "impressoes": 711,
-        "posicao": 11.7
+        "cliques": 29,
+        "impressoes": 707,
+        "posicao": 11.6
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
         "cliques": 3,
-        "impressoes": 92,
-        "posicao": 8.0
-      },
-      {
-        "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
-        "cliques": 2,
-        "impressoes": 80,
-        "posicao": 5.8
+        "impressoes": 93,
+        "posicao": 8.2
       },
       {
         "url": "http://servicefarma.far.br/",
         "cliques": 1,
-        "impressoes": 58,
-        "posicao": 7.4
+        "impressoes": 59,
+        "posicao": 7.2
+      },
+      {
+        "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
+        "cliques": 1,
+        "impressoes": 75,
+        "posicao": 5.6
       },
       {
         "url": "https://servicefarma.far.br/politica-de-privacidade/",
         "cliques": 0,
-        "impressoes": 33,
+        "impressoes": 32,
         "posicao": 2.1
       }
     ],
     "dispositivos": [
       {
         "dispositivo": "DESKTOP",
-        "cliques": 29
+        "cliques": 26
       },
       {
         "dispositivo": "MOBILE",
@@ -245,20 +245,20 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 95,
-      "usuarios": 84,
-      "taxa_engajamento": 44.2,
+      "sessoes": 108,
+      "usuarios": 98,
+      "taxa_engajamento": 37.0,
       "conversoes": 1
     },
     "origem": [
       {
         "canal": "Direct",
-        "sessoes": 44,
+        "sessoes": 59,
         "conversoes": 0
       },
       {
         "canal": "Organic Search",
-        "sessoes": 44,
+        "sessoes": 42,
         "conversoes": 1
       },
       {
@@ -268,7 +268,12 @@
       },
       {
         "canal": "Referral",
-        "sessoes": 3,
+        "sessoes": 2,
+        "conversoes": 0
+      },
+      {
+        "canal": "Organic Social",
+        "sessoes": 1,
         "conversoes": 0
       }
     ],
@@ -276,13 +281,13 @@
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 44,
+        "sessoes": 59,
         "conversoes": 0
       },
       {
         "fonte": "google",
         "midia": "organic",
-        "sessoes": 43,
+        "sessoes": 41,
         "conversoes": 1
       },
       {
@@ -292,14 +297,20 @@
         "conversoes": 0
       },
       {
-        "fonte": "linktr.ee",
-        "midia": "referral",
-        "sessoes": 2,
+        "fonte": "bing",
+        "midia": "organic",
+        "sessoes": 1,
         "conversoes": 0
       },
       {
-        "fonte": "bing",
-        "midia": "organic",
+        "fonte": "ig",
+        "midia": "social",
+        "sessoes": 1,
+        "conversoes": 0
+      },
+      {
+        "fonte": "linktr.ee",
+        "midia": "referral",
         "sessoes": 1,
         "conversoes": 0
       },
