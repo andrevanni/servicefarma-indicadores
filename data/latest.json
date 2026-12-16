@@ -245,15 +245,15 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 114,
-      "usuarios": 102,
-      "taxa_engajamento": 36.8,
+      "sessoes": 115,
+      "usuarios": 103,
+      "taxa_engajamento": 36.5,
       "conversoes": 1
     },
     "origem": [
       {
         "canal": "Direct",
-        "sessoes": 62,
+        "sessoes": 63,
         "conversoes": 0
       },
       {
@@ -281,7 +281,7 @@
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 62,
+        "sessoes": 63,
         "conversoes": 0
       },
       {
