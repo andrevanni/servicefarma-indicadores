@@ -1,29 +1,29 @@
 {
-  "coletado_em": "2026-12-23",
+  "coletado_em": "2026-12-24",
   "periodo": {
-    "inicio": "2026-11-23",
-    "fim": "2026-12-20",
+    "inicio": "2026-11-24",
+    "fim": "2026-12-21",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-11-25",
-    "fim": "2026-12-22",
+    "inicio": "2026-11-26",
+    "fim": "2026-12-23",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
       "cliques": 29,
-      "impressoes": 796,
-      "ctr": 3.64,
-      "posicao_media": 11.2
+      "impressoes": 803,
+      "ctr": 3.61,
+      "posicao_media": 11.1
     },
     "consultas": [
       {
         "termo": "service farma",
         "cliques": 19,
-        "impressoes": 31,
-        "ctr": 61.29,
+        "impressoes": 30,
+        "ctr": 63.33,
         "posicao": 1.6
       },
       {
@@ -50,9 +50,9 @@
       {
         "termo": "comercial farma",
         "cliques": 0,
-        "impressoes": 1,
+        "impressoes": 2,
         "ctr": 0,
-        "posicao": 5
+        "posicao": 6.5
       },
       {
         "termo": "consultor farma",
@@ -101,12 +101,12 @@
         "cliques": 0,
         "impressoes": 4,
         "ctr": 0,
-        "posicao": 20.2
+        "posicao": 14
       },
       {
         "termo": "farma",
         "cliques": 0,
-        "impressoes": 269,
+        "impressoes": 268,
         "ctr": 0,
         "posicao": 12.1
       },
@@ -141,9 +141,9 @@
       {
         "termo": "farma service",
         "cliques": 0,
-        "impressoes": 23,
+        "impressoes": 22,
         "ctr": 0,
-        "posicao": 11.0
+        "posicao": 11.5
       },
       {
         "termo": "farma todos",
@@ -169,16 +169,16 @@
       {
         "termo": "farmaservice",
         "cliques": 0,
-        "impressoes": 4,
+        "impressoes": 3,
         "ctr": 0,
-        "posicao": 8.8
+        "posicao": 10
       },
       {
         "termo": "farmq",
         "cliques": 0,
-        "impressoes": 4,
+        "impressoes": 3,
         "ctr": 0,
-        "posicao": 11.2
+        "posicao": 10.7
       },
       {
         "termo": "farna",
@@ -199,7 +199,7 @@
       {
         "url": "https://servicefarma.far.br/",
         "cliques": 26,
-        "impressoes": 681,
+        "impressoes": 682,
         "posicao": 11.4
       },
       {
@@ -211,19 +211,19 @@
       {
         "url": "https://servicefarma.far.br/politica-de-privacidade/",
         "cliques": 1,
-        "impressoes": 32,
+        "impressoes": 31,
         "posicao": 1.5
       },
       {
         "url": "http://servicefarma.far.br/",
         "cliques": 0,
-        "impressoes": 53,
-        "posicao": 7.7
+        "impressoes": 54,
+        "posicao": 7.6
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
         "cliques": 0,
-        "impressoes": 81,
+        "impressoes": 86,
         "posicao": 5.6
       }
     ],
@@ -245,20 +245,20 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 154,
-      "usuarios": 142,
-      "taxa_engajamento": 29.2,
+      "sessoes": 153,
+      "usuarios": 141,
+      "taxa_engajamento": 28.8,
       "conversoes": 2
     },
     "origem": [
       {
         "canal": "Direct",
-        "sessoes": 105,
+        "sessoes": 106,
         "conversoes": 0
       },
       {
         "canal": "Organic Search",
-        "sessoes": 39,
+        "sessoes": 37,
         "conversoes": 1
       },
       {
@@ -281,13 +281,13 @@
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 105,
+        "sessoes": 106,
         "conversoes": 0
       },
       {
         "fonte": "google",
         "midia": "organic",
-        "sessoes": 38,
+        "sessoes": 36,
         "conversoes": 1
       },
       {
