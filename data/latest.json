@@ -1,29 +1,29 @@
 {
-  "coletado_em": "2026-12-24",
+  "coletado_em": "2026-12-25",
   "periodo": {
-    "inicio": "2026-11-24",
-    "fim": "2026-12-21",
+    "inicio": "2026-11-25",
+    "fim": "2026-12-22",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-11-26",
-    "fim": "2026-12-23",
+    "inicio": "2026-11-27",
+    "fim": "2026-12-24",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
-      "cliques": 29,
-      "impressoes": 803,
-      "ctr": 3.61,
+      "cliques": 32,
+      "impressoes": 809,
+      "ctr": 3.96,
       "posicao_media": 11.1
     },
     "consultas": [
       {
         "termo": "service farma",
-        "cliques": 19,
-        "impressoes": 30,
-        "ctr": 63.33,
+        "cliques": 20,
+        "impressoes": 31,
+        "ctr": 64.52,
         "posicao": 1.6
       },
       {
@@ -106,7 +106,7 @@
       {
         "termo": "farma",
         "cliques": 0,
-        "impressoes": 268,
+        "impressoes": 267,
         "ctr": 0,
         "posicao": 12.1
       },
@@ -141,9 +141,9 @@
       {
         "termo": "farma service",
         "cliques": 0,
-        "impressoes": 22,
+        "impressoes": 21,
         "ctr": 0,
-        "posicao": 11.5
+        "posicao": 11.8
       },
       {
         "termo": "farma todos",
@@ -198,20 +198,26 @@
     "paginas": [
       {
         "url": "https://servicefarma.far.br/",
-        "cliques": 26,
-        "impressoes": 682,
+        "cliques": 27,
+        "impressoes": 685,
         "posicao": 11.4
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
         "cliques": 3,
-        "impressoes": 91,
+        "impressoes": 92,
         "posicao": 7.5
+      },
+      {
+        "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
+        "cliques": 2,
+        "impressoes": 90,
+        "posicao": 5.6
       },
       {
         "url": "https://servicefarma.far.br/politica-de-privacidade/",
         "cliques": 1,
-        "impressoes": 31,
+        "impressoes": 32,
         "posicao": 1.5
       },
       {
@@ -219,22 +225,16 @@
         "cliques": 0,
         "impressoes": 54,
         "posicao": 7.6
-      },
-      {
-        "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
-        "cliques": 0,
-        "impressoes": 86,
-        "posicao": 5.6
       }
     ],
     "dispositivos": [
       {
         "dispositivo": "DESKTOP",
-        "cliques": 25
+        "cliques": 27
       },
       {
         "dispositivo": "MOBILE",
-        "cliques": 4
+        "cliques": 5
       },
       {
         "dispositivo": "TABLET",
@@ -245,20 +245,20 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 153,
-      "usuarios": 141,
-      "taxa_engajamento": 28.8,
+      "sessoes": 145,
+      "usuarios": 137,
+      "taxa_engajamento": 28.3,
       "conversoes": 2
     },
     "origem": [
       {
         "canal": "Direct",
-        "sessoes": 106,
+        "sessoes": 107,
         "conversoes": 0
       },
       {
         "canal": "Organic Search",
-        "sessoes": 37,
+        "sessoes": 28,
         "conversoes": 1
       },
       {
@@ -281,13 +281,13 @@
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 106,
+        "sessoes": 107,
         "conversoes": 0
       },
       {
         "fonte": "google",
         "midia": "organic",
-        "sessoes": 36,
+        "sessoes": 28,
         "conversoes": 1
       },
       {
@@ -300,12 +300,6 @@
         "fonte": "linktr.ee",
         "midia": "referral",
         "sessoes": 4,
-        "conversoes": 0
-      },
-      {
-        "fonte": "bing",
-        "midia": "organic",
-        "sessoes": 1,
         "conversoes": 0
       },
       {
