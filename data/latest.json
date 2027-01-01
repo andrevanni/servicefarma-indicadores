@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-31",
+  "coletado_em": "2027-01-01",
   "periodo": {
-    "inicio": "2026-12-01",
-    "fim": "2026-12-28",
+    "inicio": "2026-12-02",
+    "fim": "2026-12-29",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-12-03",
-    "fim": "2026-12-30",
+    "inicio": "2026-12-04",
+    "fim": "2026-12-31",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
       "cliques": 22,
-      "impressoes": 730,
-      "ctr": 3.01,
-      "posicao_media": 11.0
+      "impressoes": 682,
+      "ctr": 3.23,
+      "posicao_media": 10.8
     },
     "consultas": [
       {
@@ -99,9 +99,9 @@
       {
         "termo": "farma",
         "cliques": 0,
-        "impressoes": 231,
+        "impressoes": 202,
         "ctr": 0,
-        "posicao": 11.9
+        "posicao": 12.0
       },
       {
         "termo": "farma +",
@@ -181,38 +181,38 @@
         "posicao": 13
       },
       {
-        "termo": "nomes",
+        "termo": "pharma gestão",
         "cliques": 0,
         "impressoes": 1,
         "ctr": 0,
-        "posicao": 4
+        "posicao": 48
       },
       {
-        "termo": "pharma gestão",
+        "termo": "pharma service",
         "cliques": 0,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0,
-        "posicao": 56.5
+        "posicao": 14
       }
     ],
     "paginas": [
       {
         "url": "https://servicefarma.far.br/",
         "cliques": 17,
-        "impressoes": 605,
-        "posicao": 11.4
+        "impressoes": 560,
+        "posicao": 11.3
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
         "cliques": 3,
-        "impressoes": 80,
-        "posicao": 8.8
+        "impressoes": 81,
+        "posicao": 7.0
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
         "cliques": 2,
         "impressoes": 86,
-        "posicao": 5.4
+        "posicao": 5.3
       },
       {
         "url": "https://servicefarma.far.br/politica-de-privacidade/",
@@ -223,7 +223,7 @@
       {
         "url": "http://servicefarma.far.br/",
         "cliques": 0,
-        "impressoes": 47,
+        "impressoes": 45,
         "posicao": 7.5
       }
     ],
@@ -245,25 +245,25 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 147,
-      "usuarios": 140,
-      "taxa_engajamento": 25.9,
+      "sessoes": 152,
+      "usuarios": 145,
+      "taxa_engajamento": 25.7,
       "conversoes": 1
     },
     "origem": [
       {
         "canal": "Direct",
-        "sessoes": 114,
+        "sessoes": 119,
         "conversoes": 0
       },
       {
         "canal": "Organic Search",
-        "sessoes": 25,
+        "sessoes": 26,
         "conversoes": 0
       },
       {
         "canal": "AI Assistant",
-        "sessoes": 4,
+        "sessoes": 3,
         "conversoes": 1
       },
       {
@@ -281,19 +281,19 @@
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 114,
+        "sessoes": 119,
         "conversoes": 0
       },
       {
         "fonte": "google",
         "midia": "organic",
-        "sessoes": 25,
+        "sessoes": 26,
         "conversoes": 0
       },
       {
         "fonte": "chatgpt.com",
         "midia": "ai-assistant",
-        "sessoes": 4,
+        "sessoes": 3,
         "conversoes": 1
       },
       {
@@ -312,7 +312,7 @@
     "campanhas": [
       {
         "campanha": "(ai-assistant)",
-        "sessoes": 4,
+        "sessoes": 3,
         "conversoes": 1
       }
     ]
