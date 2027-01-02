@@ -1,29 +1,29 @@
 {
-  "coletado_em": "2027-01-01",
+  "coletado_em": "2027-01-02",
   "periodo": {
-    "inicio": "2026-12-02",
-    "fim": "2026-12-29",
+    "inicio": "2026-12-03",
+    "fim": "2026-12-30",
     "dias": 28
   },
   "periodo_ga4": {
-    "inicio": "2026-12-04",
-    "fim": "2026-12-31",
+    "inicio": "2026-12-05",
+    "fim": "2027-01-01",
     "dias": 28
   },
   "site": "sc-domain:servicefarma.far.br",
   "search_console": {
     "resumo": {
       "cliques": 22,
-      "impressoes": 682,
-      "ctr": 3.23,
-      "posicao_media": 10.8
+      "impressoes": 652,
+      "ctr": 3.37,
+      "posicao_media": 10.9
     },
     "consultas": [
       {
         "termo": "service farma",
-        "cliques": 14,
+        "cliques": 13,
         "impressoes": 24,
-        "ctr": 58.33,
+        "ctr": 54.17,
         "posicao": 1.8
       },
       {
@@ -99,16 +99,9 @@
       {
         "termo": "farma",
         "cliques": 0,
-        "impressoes": 202,
+        "impressoes": 183,
         "ctr": 0,
         "posicao": 12.0
-      },
-      {
-        "termo": "farma +",
-        "cliques": 0,
-        "impressoes": 2,
-        "ctr": 0,
-        "posicao": 12
       },
       {
         "termo": "farma empresa",
@@ -127,9 +120,9 @@
       {
         "termo": "farma service",
         "cliques": 0,
-        "impressoes": 28,
+        "impressoes": 30,
         "ctr": 0,
-        "posicao": 13.5
+        "posicao": 13.3
       },
       {
         "termo": "farma todos",
@@ -193,25 +186,32 @@
         "impressoes": 1,
         "ctr": 0,
         "posicao": 14
+      },
+      {
+        "termo": "pharma service company",
+        "cliques": 0,
+        "impressoes": 2,
+        "ctr": 0,
+        "posicao": 24.5
       }
     ],
     "paginas": [
       {
         "url": "https://servicefarma.far.br/",
-        "cliques": 17,
-        "impressoes": 560,
-        "posicao": 11.3
+        "cliques": 16,
+        "impressoes": 532,
+        "posicao": 11.6
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-precos-farmacia/",
-        "cliques": 3,
-        "impressoes": 81,
-        "posicao": 7.0
+        "cliques": 4,
+        "impressoes": 76,
+        "posicao": 6.3
       },
       {
         "url": "https://servicefarma.far.br/gestao-de-compras-e-estoque/",
         "cliques": 2,
-        "impressoes": 86,
+        "impressoes": 87,
         "posicao": 5.3
       },
       {
@@ -245,20 +245,20 @@
   "ga4": {
     "configurado": true,
     "resumo": {
-      "sessoes": 152,
-      "usuarios": 145,
-      "taxa_engajamento": 25.7,
+      "sessoes": 144,
+      "usuarios": 138,
+      "taxa_engajamento": 26.4,
       "conversoes": 1
     },
     "origem": [
       {
         "canal": "Direct",
-        "sessoes": 119,
+        "sessoes": 114,
         "conversoes": 0
       },
       {
         "canal": "Organic Search",
-        "sessoes": 26,
+        "sessoes": 23,
         "conversoes": 0
       },
       {
@@ -281,13 +281,13 @@
       {
         "fonte": "(direct)",
         "midia": "(none)",
-        "sessoes": 119,
+        "sessoes": 114,
         "conversoes": 0
       },
       {
         "fonte": "google",
         "midia": "organic",
-        "sessoes": 26,
+        "sessoes": 23,
         "conversoes": 0
       },
       {
